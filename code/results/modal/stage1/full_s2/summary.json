@@ -1,0 +1,8 @@
+{
+  "best_epoch": 198,
+  "best_val_acc": 0.7225,
+  "train_time_seconds_excluding_metrics": 2061.557749325995,
+  "total_wall_time_seconds_including_metrics": 2377.7903064629995,
+  "avg_train_epoch_time_seconds": 10.307788746629974,
+  "avg_wall_epoch_time_seconds": 11.763182938615032
+}

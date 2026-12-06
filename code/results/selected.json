@@ -1,0 +1,146 @@
+{
+  "ga": {
+    "tag": "lr1e-6",
+    "extra": [
+      "--unlearning-lr",
+      "1e-6"
+    ],
+    "metrics": {
+      "forget_acc": 0.712,
+      "retain_acc": 0.9798190954773869,
+      "retain_affected_acc": 0.672,
+      "n_forget": 250,
+      "n_retain": 49750,
+      "n_retain_affected": 250
+    },
+    "rule": "fallback-max-retain",
+    "n_configs": 5,
+    "n_qualifying": 0
+  },
+  "ft": {
+    "tag": "lr3e-2",
+    "extra": [
+      "--unlearning-lr",
+      "3e-2"
+    ],
+    "metrics": {
+      "forget_acc": 0.388,
+      "retain_acc": 0.901467336683417,
+      "retain_affected_acc": 0.708,
+      "n_forget": 250,
+      "n_retain": 49750,
+      "n_retain_affected": 250
+    },
+    "rule": "constrained-min-forget",
+    "n_configs": 5,
+    "n_qualifying": 4
+  },
+  "rl": {
+    "tag": "lr3e-2",
+    "extra": [
+      "--unlearning-lr",
+      "3e-2"
+    ],
+    "metrics": {
+      "forget_acc": 0.58,
+      "retain_acc": 0.9042010050251257,
+      "retain_affected_acc": 0.784,
+      "n_forget": 250,
+      "n_retain": 49750,
+      "n_retain_affected": 250
+    },
+    "rule": "constrained-min-forget",
+    "n_configs": 5,
+    "n_qualifying": 4
+  },
+  "salun": {
+    "tag": "lr1e-3_m0.1",
+    "extra": [
+      "--unlearning-lr",
+      "1e-3",
+      "--mask-topk-ratio",
+      "0.1"
+    ],
+    "metrics": {
+      "forget_acc": 0.828,
+      "retain_acc": 0.9985527638190955,
+      "retain_affected_acc": 0.936,
+      "n_forget": 250,
+      "n_retain": 49750,
+      "n_retain_affected": 250
+    },
+    "rule": "constrained-min-forget",
+    "n_configs": 4,
+    "n_qualifying": 4
+  },
+  "iu": {
+    "tag": "a1",
+    "extra": [
+      "--alpha",
+      "1"
+    ],
+    "metrics": {
+      "forget_acc": 0.928,
+      "retain_acc": 0.9262110552763819,
+      "retain_affected_acc": 0.888,
+      "n_forget": 250,
+      "n_retain": 49750,
+      "n_retain_affected": 250
+    },
+    "rule": "constrained-min-forget",
+    "n_configs": 5,
+    "n_qualifying": 1
+  },
+  "amun": {
+    "tag": "advonly_lr1e-2",
+    "extra": [
+      "--unlearn-method",
+      "advonly",
+      "--unlearning-lr",
+      "1e-2",
+      "--attack",
+      "pgdl2"
+    ],
+    "metrics": {
+      "forget_acc": 0.896,
+      "retain_acc": 0.9944120603015075,
+      "retain_affected_acc": 0.992,
+      "n_forget": 250,
+      "n_retain": 49750,
+      "n_retain_affected": 250
+    },
+    "rule": "constrained-min-forget",
+    "n_configs": 6,
+    "n_qualifying": 4
+  },
+  "ltd": {
+    "tag": "lr1e-4",
+    "extra": [
+      "--mode",
+      "distill",
+      "--teacher-type",
+      "resnet8",
+      "--n-support",
+      "1000",
+      "--retain-loss-weight",
+      "1",
+      "--forget-loss-weight",
+      "2",
+      "--teacher-accuracy-threshold",
+      "0.99",
+      "--unlearning-lr",
+      "1e-4"
+    ],
+    "metrics": {
+      "forget_acc": 0.428,
+      "retain_acc": 0.9952562814070351,
+      "retain_affected_acc": 0.96,
+      "n_forget": 250,
+      "n_retain": 49750,
+      "n_retain_affected": 250
+    },
+    "rule": "constrained-min-forget",
+    "n_configs": 4,
+    "n_qualifying": 3
+  }
+}

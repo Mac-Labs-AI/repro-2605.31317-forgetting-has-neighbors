@@ -1,0 +1,91 @@
+{
+ "platform": "Modal, NVIDIA A10 (24 GB), 4 vCPU, 16 GiB; preemptible Functions; app ltd/space/modal_app.py",
+ "status": "stage 1 seeds 0-4 complete as of 16:51 ET; stage 2 still running; finalize not started",
+ "note": "Accuracies at epoch 200 on the CIFAR-100 test split (10,000 images; 100 per class). Container log timestamps are UTC.",
+ "runs": {
+  "full_s0": {
+   "epochs_done": 200,
+   "test_acc": 72.01,
+   "forget_class_acc": 58.0,
+   "retain_classes_mean_acc": 72.15,
+   "complete": true
+  },
+  "full_s1": {
+   "epochs_done": 200,
+   "test_acc": 72.02,
+   "forget_class_acc": 59.0,
+   "retain_classes_mean_acc": 72.15,
+   "complete": true
+  },
+  "full_s2": {
+   "epochs_done": 200,
+   "test_acc": 72.07,
+   "forget_class_acc": 57.0,
+   "retain_classes_mean_acc": 72.22,
+   "complete": true
+  },
+  "full_s3": {
+   "epochs_done": 200,
+   "test_acc": 71.44,
+   "forget_class_acc": 64.0,
+   "retain_classes_mean_acc": 71.52,
+   "complete": true
+  },
+  "full_s4": {
+   "epochs_done": 200,
+   "test_acc": 72.29,
+   "forget_class_acc": 64.0,
+   "retain_classes_mean_acc": 72.37,
+   "complete": true
+  },
+  "retrain_s0": {
+   "epochs_done": 200,
+   "test_acc": 72.31,
+   "forget_class_acc": 50.0,
+   "retain_classes_mean_acc": 72.54,
+   "complete": true
+  },
+  "retrain_s1": {
+   "epochs_done": 200,
+   "test_acc": 71.94,
+   "forget_class_acc": 50.0,
+   "retain_classes_mean_acc": 72.16,
+   "complete": true
+  },
+  "retrain_s2": {
+   "epochs_done": 200,
+   "test_acc": 71.9,
+   "forget_class_acc": 47.0,
+   "retain_classes_mean_acc": 72.15,
+   "complete": true
+  },
+  "retrain_s3": {
+   "epochs_done": 200,
+   "test_acc": 71.95,
+   "forget_class_acc": 52.0,
+   "retain_classes_mean_acc": 72.15,
+   "complete": true
+  },
+  "retrain_s4": {
+   "epochs_done": 200,
+   "test_acc": 72.31,
+   "forget_class_acc": 47.0,
+   "retain_classes_mean_acc": 72.57,
+   "complete": true
+  }
+ },
+ "full": {
+  "n_seeds_complete": 5,
+  "test_acc_mean": 71.97,
+  "test_acc_sd": 0.32,
+  "forget_class_acc_mean": 60.4,
+  "train_time_s_mean": 2116.0
+ },
+ "retrain": {
+  "n_seeds_complete": 5,
+  "test_acc_mean": 72.08,
+  "test_acc_sd": 0.21,
+  "forget_class_acc_mean": 49.2,
+  "train_time_s_mean": 2149.0
+ }
+}

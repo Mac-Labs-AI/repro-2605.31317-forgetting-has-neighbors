@@ -1,3 +1,5 @@
+> **Official results (December 5, 2026).** The tables and verdict below are from an earlier local run. The official reproduction is the Modal A10 run in [README.md](../README.md) and `results/`: **partially verified**. LTD still has the smallest gap to retraining among the methods we evaluated (global 2.1 pp, paper 2.4), but SalUn was not evaluated on that run, and several baseline cells differ from the paper.
+
 # Forgetting Has Neighbors
 
 *Localized Collateral Forgetting in Machine Unlearning*

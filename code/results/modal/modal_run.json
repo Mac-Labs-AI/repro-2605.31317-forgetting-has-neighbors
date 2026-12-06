@@ -1,0 +1,86 @@
+{
+ "stage": "all",
+ "t0": 1796514042.991303,
+ "stage1": [
+  {
+   "run": "full_s0",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "run": "retrain_s0",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "run": "full_s1",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "run": "retrain_s1",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "run": "full_s2",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "run": "retrain_s2",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "run": "full_s3",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "run": "retrain_s3",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "run": "full_s4",
+   "skipped": true,
+   "seconds": 0
+  },
+  {
+   "run": "retrain_s4",
+   "skipped": true,
+   "seconds": 0
+  }
+ ],
+ "stage2": [
+  "there are open files preventing the operation: path logs/stage2/salun_lr1e-2_m0.5_s0.log is open from '/usr/local/bin/python -m cifar.methods.salun --save-dir /work/runs/stage2/salun/lr1e-2_m0.5 --model-path /work/runs/full_s0/best_model.pt --seed 0 --dataset-name cifar100 --class-to-forget 25 --class-fraction-to-forget 0.5 --unlearning-batch-size 256 --weight-decay 1e-6 --unlearning-lr 1e-2 --mask-topk-ratio 0.5 --num-epochs 20 --momentum 0.9'",
+  {
+   "method": "ga",
+   "rc": 0,
+   "seconds": 1.4644241333007812
+  },
+  {
+   "method": "ft",
+   "rc": 0,
+   "seconds": 0.9649648666381836
+  },
+  "there are open files preventing the operation: path logs/stage2/salun_lr1e-2_m0.5_s0.log is open from '/usr/local/bin/python -m cifar.methods.salun --save-dir /work/runs/stage2/salun/lr1e-2_m0.5 --model-path /work/runs/full_s0/best_model.pt --seed 0 --dataset-name cifar100 --class-to-forget 25 --class-fraction-to-forget 0.5 --unlearning-batch-size 256 --weight-decay 1e-6 --unlearning-lr 1e-2 --mask-topk-ratio 0.5 --num-epochs 20 --momentum 0.9'",
+  "there are open files preventing the operation: path logs/stage2/salun_lr1e-2_m0.5_s0.log is open from '/usr/local/bin/python -m cifar.methods.salun --save-dir /work/runs/stage2/salun/lr1e-2_m0.5 --model-path /work/runs/full_s0/best_model.pt --seed 0 --dataset-name cifar100 --class-to-forget 25 --class-fraction-to-forget 0.5 --unlearning-batch-size 256 --weight-decay 1e-6 --unlearning-lr 1e-2 --mask-topk-ratio 0.5 --num-epochs 20 --momentum 0.9'",
+  "there are open files preventing the operation: path logs/stage2/salun_lr1e-2_m0.5_s0.log is open from '/usr/local/bin/python -m cifar.methods.salun --save-dir /work/runs/stage2/salun/lr1e-2_m0.5 --model-path /work/runs/full_s0/best_model.pt --seed 0 --dataset-name cifar100 --class-to-forget 25 --class-fraction-to-forget 0.5 --unlearning-batch-size 256 --weight-decay 1e-6 --unlearning-lr 1e-2 --mask-topk-ratio 0.5 --num-epochs 20 --momentum 0.9'",
+  {
+   "method": "amun",
+   "rc": 0,
+   "seconds": 2783.7203578948975
+  }
+ ],
+ "finalize": {
+  "rc": [
+   0,
+   0,
+   0
+  ],
+  "seconds": 724.7682108879089
+ },
+ "t1": 1796517805.5404117
+}
