@@ -1,24 +1,28 @@
 {
  "paper": "2605.31317",
  "claim": "On source CIFAR-100 partial-class deletion, Local Teacher Distillation better matches retraining globally and in the affected-class neighborhood than standard unlearning baselines, with residual utility loss and additional training work.",
- "source": "Modal A10 run, December 5, 2026; results/tables_measured.json (scripts/aggregate.py on upstream cifar.evaluate outputs). SalUn is absent because only seed 0 of the selected config was trained and finalize did not evaluate it.",
+ "source": "Modal A10 run, December 5, 2026, plus a same-day SalUn finish (App. B.2 re-applied to the complete seed-0 grid, selected lr1e-2_m0.9, 5-seed cifar.evaluate). Official numbers: results/tables_measured.json from scripts/aggregate.py.",
  "reported": {
   "Retrain UA / RA / TA / MIA (%)": "47.4\u00b13.2 / 99.9\u00b10.0 / 72.1\u00b10.2 / 71.3\u00b13.1",
   "LTD UA / RA / TA / MIA (%)": "53.4\u00b18.4 / 99.4\u00b10.1 / 70.8\u00b10.3 / 69.4\u00b19.4",
   "LTD Avg. Gap (pp)": "2.4",
   "Baseline Avg. Gap: RL / FT / GA / IU / SalUn / AMUN": "12.2 / 21.2 / 7.7 / 6.6 / 10.6 / 13.0",
   "Affected-class gap: LTD vs GA / RL": "4.9 vs 24.3 / 12.6",
-  "Runtime LTD vs retrain (s, A100)": "226.5\u00b15.2 vs 1558.9\u00b122.0"
+  "Runtime LTD vs retrain (s, A100)": "226.5\u00b15.2 vs 1558.9\u00b122.0",
+  "SalUn UA / RA / TA / MIA (%)": "67.2 / 94.3 / 67.9 / 84.0",
+  "SalUn Avg. Gap (pp)": "10.6"
  },
  "measured": {
   "Retrain UA / RA / TA / MIA (%)": "47.2 \u00b1 2.3 / 99.9 \u00b1 0.0 / 72.2 \u00b1 0.2 / 71.0 \u00b1 2.2",
   "LTD UA / RA / TA / MIA (%)": "52.6 \u00b1 6.0 / 99.5 \u00b1 0.0 / 70.8 \u00b1 0.4 / 72.3 \u00b1 6.0",
   "LTD Avg. Gap, global / affected-class (pp)": "2.1 / 4.8",
-  "Baseline Avg. Gap, global: RL / FT / GA / IU / SalUn / AMUN": "10.1 / 14.2 / 9.6 / 22.1 / not measured / 21.1",
+  "Baseline Avg. Gap, global: RL / FT / GA / IU / SalUn / AMUN": "10.1 / 14.2 / 9.6 / 22.1 / 11.8 / 21.1",
   "Runtime LTD vs retrain (s, Modal A10)": "268.6 \u00b1 1.3 vs 2148.8 \u00b1 49.6",
-  "SalUn": "not measured (only seed 0 of selected config lr1e-3_m0.1 was trained; finalize did not evaluate it)"
+  "SalUn UA / RA / TA / MIA (%)": "78.3 \u00b1 6.0 / 95.0 \u00b1 0.9 / 67.6 \u00b1 0.7 / 77.8 \u00b1 8.1",
+  "SalUn Avg. Gap, global / affected-class (pp)": "11.8 / 13.4",
+  "SalUn selected config": "lr1e-2_m0.9"
  },
- "verdict": "partially verified",
- "status": "Modal stage 1 (5/5 seeds), stage 2 (6 of 7 methods evaluated on 5 seeds), SalUn unevaluated",
- "verdict_note": "LTD's own row matches the paper (global Avg. Gap 2.1 vs 2.4; affected-class 4.8 vs 4.9) and has the smallest gap among the six methods we evaluated (next best globally: GA 9.6; affected-class: FT 11.1). SalUn, a Table 1 baseline, was not evaluated on this run. Several other baseline cells differ substantially from the paper (IU UA 93.3 vs 70.6, AMUN UA 89.7 vs 67.4), in part because the App. B.2 rule selected different hyperparameters (IU a1, FT/RL lr3e-2) than our earlier local run."
+ "verdict": "partially_verified",
+ "status": "partially_verified",
+ "verdict_note": "LTD's own row still matches the paper (global gap 2.1 vs 2.4; affected-class 4.8 vs 4.9). LTD remains closest to retraining after SalUn is included. SalUn measured 78.3 \u00b1 6.0 / 95.0 \u00b1 0.9 / 67.6 \u00b1 0.7 / 77.8 \u00b1 8.1, gap 11.8 (paper 67.2 / 94.3 / 67.9 / 84.0, gap 10.6), config lr1e-2_m0.9. IU and AMUN still forget much less than the paper (high UA); FT and RL were selected at lr 3e-2. The verdict stays partial because those baseline cells do not support a full verification of the seven-method claim."
 }

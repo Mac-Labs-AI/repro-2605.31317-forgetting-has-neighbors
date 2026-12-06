@@ -54,24 +54,24 @@
     "n_qualifying": 4
   },
   "salun": {
-    "tag": "lr1e-3_m0.1",
+    "tag": "lr1e-2_m0.9",
     "extra": [
       "--unlearning-lr",
-      "1e-3",
+      "1e-2",
       "--mask-topk-ratio",
-      "0.1"
+      "0.9"
     ],
     "metrics": {
-      "forget_acc": 0.828,
-      "retain_acc": 0.9985527638190955,
-      "retain_affected_acc": 0.936,
+      "forget_acc": 0.768,
+      "retain_acc": 0.9588341708542714,
+      "retain_affected_acc": 0.916,
       "n_forget": 250,
       "n_retain": 49750,
       "n_retain_affected": 250
     },
     "rule": "constrained-min-forget",
-    "n_configs": 4,
-    "n_qualifying": 4
+    "n_configs": 9,
+    "n_qualifying": 6
   },
   "iu": {
     "tag": "a1",

@@ -122,6 +122,32 @@ def orchestrate(stage: str = "all"):
     return rec
 
 
+@app.function(cpu=0.25, memory=512, volumes={"/vol": vol}, timeout=8 * 3600, retries=modal.Retries(max_retries=3))
+def salun_orchestrate():
+    """Finish the SalUn Table-1 row: complete the seed-0 App. B.2 grid, re-select, train seeds 0-4, evaluate, aggregate.
+
+    Resumable: stage2.py skips finished configs. finalize() rebuilds selected.json, skips existing retrain eval, and writes tables_measured.json.
+    Intended to run with LTD_MAX_GPUS=1 (one preemptible A10) under the $5 SalUn cap.
+    """
+    rec = {"stage": "salun_finish", "t0": time.time()}
+    rec["stage2"] = stage2.remote("salun")
+    rec["finalize"] = finalize.remote()
+    rec["t1"] = time.time()
+    vol.reload()
+    Path("/vol/results").mkdir(exist_ok=True)
+    Path("/vol/results/salun_run.json").write_text(json.dumps(rec, indent=1, default=str))
+    vol.commit()
+    return rec
+
+
+@app.local_entrypoint()
+def salun_finish():
+    """Launch only SalUn finish + aggregate. Use: LTD_MAX_GPUS=1 modal run --detach modal_app.py::salun_finish"""
+    call = salun_orchestrate.spawn()
+    print("salun_orchestrator call:", call.object_id, flush=True)
+    # Do not call .get() here: --detach keeps the spawned run alive; a local watcher polls billing and the volume.
+
+
 @app.local_entrypoint()
 def main(stage: str = "all"):
     call = orchestrate.spawn(stage)

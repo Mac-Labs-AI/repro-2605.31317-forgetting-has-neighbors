@@ -16,7 +16,8 @@ Author code: [polina-dolgova/local_teacher_distillation](https://github.com/poli
 
 Hackathon claim (Tables 1 and 2, CIFAR-100, ResNet-56, half of class 25 forgotten): Local Teacher Distillation better matches retraining, globally and in the affected-class neighborhood, than standard unlearning baselines, with residual utility loss and additional training work.
 
-**Verdict: partially verified.** On the official Modal A10 run (December 5, 2026, five seeds), LTD's own row matches the paper (global Avg. Gap 2.1 pp vs 2.4; affected-class 4.8 vs 4.9) and has the smallest gap among the six methods we evaluated (next best: GA 9.6 globally, FT 11.1 on the affected class). SalUn, a Table 1 baseline, was not evaluated: only seed 0 of the selected config was trained, and finalize did not score it. Several other baseline cells differ substantially from the paper (IU UA 93.3 vs 70.6; AMUN UA 89.7 vs 67.4), in part because the paper's selection rule picked IU `a1` and FT/RL `lr3e-2` on this run.
+**Verdict: partially verified.** On the official Modal A10 run (December 5, 2026, five seeds), LTD's own row matches the paper (global Avg. Gap 2.1 pp vs 2.4; affected-class 4.8 vs 4.9) and has the smallest gap among all seven Table 1 methods, including SalUn (next best among the other methods: GA 9.6 globally, FT 11.1 on the affected class). SalUn was evaluated after a same-day finish that completed the seed-0 App. B.2 grid and selected `lr1e-2_m0.9`: 78.3 ± 6.0 / 95.0 ± 0.9 / 67.6 ± 0.7 / 77.8 ± 8.1 (UA / RA / TA / MIA, %), global gap 11.8 (paper 67.2 / 94.3 / 67.9 / 84.0, gap 10.6). Several other baseline cells still differ substantially from the paper (IU UA 93.3 ± 1.6 vs 70.6; AMUN UA 89.7 ± 1.2 vs 67.4), in part because the paper's selection rule picked IU `a1` and FT/RL `lr3e-2` on this run. That is why the verdict stays partial.
+
 
 Numbers are percent, mean ± population SD over seeds 0-4. Ours in **bold** are the LTD row.
 
