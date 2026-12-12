@@ -7,10 +7,10 @@ Author code: [polina-dolgova/local_teacher_distillation](https://github.com/poli
 
 ## Links
 
-- Hugging Face Space (private until review): [mackenzietechdocs/repro-2605.31317-forgetting-has-neighbors](https://huggingface.co/spaces/mackenzietechdocs/repro-2605.31317-forgetting-has-neighbors)
-- Traces dataset (private): [mackenzietechdocs/repro-2605.31317-forgetting-has-neighbors-traces](https://huggingface.co/datasets/mackenzietechdocs/repro-2605.31317-forgetting-has-neighbors-traces)
-- Explainer (private): [mackenzietechdocs/explainer-2605.31317-forgetting-has-neighbors](https://huggingface.co/spaces/mackenzietechdocs/explainer-2605.31317-forgetting-has-neighbors)
-- Hub index (private): [Mac-Labs-AI/neurips-2026-reproductions](https://github.com/Mac-Labs-AI/neurips-2026-reproductions)
+- Hugging Face Space: [mackenzietechdocs/repro-2605.31317-forgetting-has-neighbors](https://huggingface.co/spaces/mackenzietechdocs/repro-2605.31317-forgetting-has-neighbors)
+- Traces dataset: [mackenzietechdocs/repro-2605.31317-forgetting-has-neighbors-traces](https://huggingface.co/datasets/mackenzietechdocs/repro-2605.31317-forgetting-has-neighbors-traces)
+- Explainer: [mackenzietechdocs/explainer-2605.31317-forgetting-has-neighbors](https://huggingface.co/spaces/mackenzietechdocs/explainer-2605.31317-forgetting-has-neighbors)
+- Hub index: [Mac-Labs-AI/neurips-2026-reproductions](https://github.com/Mac-Labs-AI/neurips-2026-reproductions)
 
 ## Claim and verdict
 
